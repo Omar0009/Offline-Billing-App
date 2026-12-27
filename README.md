@@ -1,5 +1,8 @@
 # Offline-Billing-App
-Its an offline billng app that can generate directly into pdf which specifically made for Green Source BD/EXE Bangladesh which is a solar company.Lang used python.
+Description: Offline Python desktop billing & invoicing app with direct A4 PDF generation, built for Green Source BD / EXE Bangladesh.
+ython, billing-software, invoice-generator, pdf-generation, reportlab, desktop-app
+
+ 
 Run this script first
 /usr/local/bin/python3 -m pip install reportlab
 #for data visualization
