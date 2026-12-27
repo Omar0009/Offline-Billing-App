@@ -1,0 +1,4 @@
+reportlab
+num2words
+matplotlib
+pyinstaller
